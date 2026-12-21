@@ -1,15 +1,5 @@
 # AfkZone
 
-## Build on GitHub
-1. github.com > New repository (name: AfkZone) > Create.
-2. "uploading an existing file" > upload AfkZone-source.zip (do NOT unzip) > Commit.
-3. Add file > Create new file. Name it: .github/workflows/build.yml
-   Paste the contents of build.yml > Commit.
-4. Actions tab > wait for the green check > open the run > Artifacts > AfkZone.
-5. Unzip the download, put the .jar in your server's plugins folder, restart.
-
-Red X? Open the run, copy the error lines, send them to Claude.
-
 ## Set up in game
 /afkzone wand          (left click one corner, right click the other)
 /afkzone create spawn  (stand where /afkzone tp should put players)
