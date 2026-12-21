@@ -1,0 +1,16 @@
+name: AfkZone
+version: 1.0.0
+main: me.kwek.afkzone.AfkZonePlugin
+api-version: '1.21'
+softdepend: [Essentials, CMI]
+commands:
+  afkzone:
+    description: AFK zones
+    aliases: [afkz]
+permissions:
+  afkzone.admin: {default: op}
+  afkzone.bypass.iplimit: {default: false}
+  afkzone.multiplier.2: {default: false}
+  afkzone.multiplier.3: {default: false}
+  afkzone.multiplier.4: {default: false}
+  afkzone.multiplier.5: {default: false}
